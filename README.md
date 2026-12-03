@@ -50,6 +50,10 @@ These SOPs are the checklists we use at SOFTLOGIX Technologies for local and ser
 - [ga4-gtm-conversion-tracking-kit](https://github.com/softlogixtechnologies/ga4-gtm-conversion-tracking-kit): the tracking setup SOP 01 and SOP 04 assume.
 - [nextjs-programmatic-seo-starter](https://github.com/softlogixtechnologies/nextjs-programmatic-seo-starter): service × location landing pages to send ad traffic to.
 
+## Questions
+
+Ask in [Discussions → Q&A](https://github.com/softlogixtechnologies/paid-media-sop-playbook/discussions/categories/q-a). If a step is out of date or unclear, open an issue or a pull request. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Platforms change
 
 Ad platforms change settings and defaults often. Treat these SOPs as a process, and check the platform's current interface and documentation when a setting has moved. Pull requests that update a step are welcome.
